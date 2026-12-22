@@ -1,0 +1,6 @@
+{
+  "name": "The Rumour Machine — GoSaaS Organisational Change Simulation",
+  "description": "An interactive organisational change simulation demonstrating how management silence fuels uncertainty and how transparent communication supports role clarity following the Argano acquisition of GoSaaS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
